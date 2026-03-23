@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>awesome website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&family=Libertinus+Serif+Display&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Ponomar&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="main">
+        <nav>
+            <h2 class="logo">Tmzz</h2>
+            <ul>
+                <li><a href="#">home</a></li>
+                <li><a href="#">about us</a></li>
+                <li><a href="#">services</a></li>
+                <li><a href="#">our package</a></li>
+                <li><a href="#">contact</a></li>
+            </ul>
+        </nav>
+        <div class="text">
+            <h1>awesome <span>website</span> header</h1>
+            <p>Lorem ipsum dolor sit, amet consectetur<br> 
+                adipisicing elit. Eos, architecto?</p>
+                <a href="#">subscraib</a>
+        </div>
+        <div class="main-img">
+            <img src="./business-woman-isolated-illustration-ai-generative-free-png.webp" alt="">
+        </div>
+    </div>
+    <style>
+        *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+.main{
+    height: 100vh;
+    width: 100%;
+    background-color: #a1d1e3;
+    position: relative;
+}
+nav{
+    width: 85%;
+    margin: auto;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    font-size: 35px;
+    font-style: italic;
+    letter-spacing: 3px;
+    color: #003250;
+    font-weight: 600;
+}
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    margin: 10px 20px;
+}
+nav ul li a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: #003256;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    font-weight: 300;
+}
+nav ul li a:hover{
+    color: #f73535;
+}
+.text{
+    margin-left: 7%;
+    margin-top: 12%;
+    position: relative;
+    z-index: 100;
+}
+.text h1{
+    font-size: 55px;
+    margin-bottom: 20px;
+    color: #003256;
+    text-transform: capitalize;
+    font-weight: 400;
+}
+span{
+        color: #f73535;
+        font-weight: 300;
+        line-height: 30px;
+}
+.text a{
+    text-decoration: none;
+    color:white;
+    padding: 10px 25px;
+    margin: 15px 0;
+    display: inline-block;
+    background-color:#f73535 ;
+    border: 2px solid #f73535;
+    letter-spacing: 1px;
+    font-size: 15px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+.text a:hover{
+    background-color: transparent;
+    color: #003256;
+    border: 2px solid #003256;
+}
+.main-img{
+    width: 40%;
+    height: 80%;
+    position: absolute;
+    bottom: 0;
+    right: 100px;
+}
+.main-img img{
+    height: 100%;
+    position: absolute;
+    bottom: 0;
+    left:50%;
+    transform: translate(-50%);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.main-img img:hover{
+    left: 54%;
+}
+p{
+    font-weight: 500;
+   color: #010102;
+   letter-spacing: 1.8px;
+   
+}
+    </style>
+</body>
+</html>
